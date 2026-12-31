@@ -36,7 +36,7 @@ export function Facilities() {
                   Programs &amp; <span className="text-lime">Facilities.</span>
                 </>
               }
-              intro="Seven ways to train, plus the amenities that make every session comfortable."
+              intro="Draft program and facility details based on the supplied gym description. Confirm specifics with the owner."
             />
           </div>
           <div
@@ -45,7 +45,7 @@ export function Facilities() {
             style={{ "--reveal-delay": "80ms" } as React.CSSProperties}
           >
             <span className="h-px w-12 bg-lime/60" />
-            Seven programs · One studio
+            Seven slots · Unisex center
           </div>
         </div>
 
@@ -64,7 +64,7 @@ export function Facilities() {
                 <div className="image-shine relative aspect-[4/3] overflow-hidden">
                   <Image
                     src={program.image}
-                    alt={`${program.title} at GOOD SHAPE.`}
+                    alt="Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX."
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
@@ -113,8 +113,8 @@ export function Facilities() {
               className="reveal max-w-xl text-[0.8rem] leading-relaxed text-ash lg:col-span-6 lg:ml-auto lg:text-right"
               style={{ "--reveal-delay": "70ms" } as React.CSSProperties}
             >
-              A clean, comfortable and safety-conscious studio with the
-              facilities that support a consistent routine.
+              Draft facility and amenity list — confirm which items are
+              currently available directly with the owner.
             </p>
           </div>
 
@@ -146,7 +146,7 @@ export function Facilities() {
             <h3 className="mt-4 font-display text-[1.8rem] leading-tight tracking-wide text-chalk sm:text-[2.1rem]">
               Why Choose
               <br />
-              <span className="text-lime">GOOD SHAPE?</span>
+              <span className="text-lime">ONE&apos;MORE REP?</span>
             </h3>
           </div>
           <ul className="grid gap-3 sm:grid-cols-2 lg:col-span-8">
@@ -171,8 +171,8 @@ export function Facilities() {
         </div>
 
         <p className="mt-8 text-[0.62rem] leading-relaxed text-ash/85">
-          Photographs show the GOOD SHAPE studio. Facility and program
-          availability can be confirmed directly with GOOD SHAPE.
+          Sample images supplied for ONE&apos;MORE REP FITNESS GYM UNISEX.
+          Facilities and programs marked draft require owner confirmation.
         </p>
       </div>
     </section>

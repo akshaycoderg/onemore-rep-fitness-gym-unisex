@@ -1,8 +1,8 @@
 {
-  "name": "good-shape-fitness-studio",
+  "name": "onemore-rep-fitness-gym-unisex",
   "version": "1.0.0",
   "private": true,
-  "description": "GOOD SHAPE (Health & Fitness Studio) — unisex gym and fitness studio in Maharaj Nagar, Lakhimpur Kheri.",
+  "description": "ONE'MORE REP FITNESS GYM UNISEX — unisex fitness center in Lakhimpur, Uttar Pradesh.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

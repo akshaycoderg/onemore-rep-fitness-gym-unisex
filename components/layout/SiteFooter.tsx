@@ -1,7 +1,6 @@
-import { ArrowUp, Clock, MapPin, Phone } from "lucide-react";
+import { ArrowUp, Clock, MapPin, MessageCircle, Phone } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
-import { InstagramIcon } from "@/components/ui/InstagramIcon";
-import { navLinks, site } from "@/lib/site";
+import { generalWhatsappUrl, navLinks, site } from "@/lib/site";
 
 const membershipLinks = [
   "Daily Pass",
@@ -13,8 +12,8 @@ const membershipLinks = [
 const programLinks = [
   "Strength Training",
   "Cardio Training",
-  "Zumba",
-  "Yoga & Conditioning",
+  "Guided Workouts",
+  "Unisex Training",
 ];
 
 export function SiteFooter() {
@@ -29,25 +28,25 @@ export function SiteFooter() {
           <div className="sm:col-span-2 lg:col-span-4 lg:pr-8">
             <Logo />
             <p className="mt-5 max-w-xs font-display text-[1.15rem] leading-tight tracking-wide text-chalk">
-              Your Fitness. Your Strength. Your Journey.
+              {site.tagline}
             </p>
             <p className="mt-4 max-w-xs text-[0.82rem] leading-[1.8] text-ash">
-              {site.addressShort}, Uttar Pradesh. A unisex gym and fitness
-              studio with strength, cardio, Zumba, yoga and personal training.
+              {site.addressShort}, Uttar Pradesh. A unisex fitness center
+              focused on strength training, cardio and guided workouts.
             </p>
             <div className="mt-5 flex gap-2">
               <a
-                href={site.instagramUrl}
+                href={generalWhatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`GOOD SHAPE on Instagram (${site.instagramHandle})`}
+                aria-label="Chat with ONE'MORE REP FITNESS GYM UNISEX on WhatsApp"
                 className="flex h-9 w-9 items-center justify-center border border-white/10 text-ash transition-colors hover:border-lime hover:text-lime"
               >
-                <InstagramIcon size={15} />
+                <MessageCircle size={15} aria-hidden="true" />
               </a>
             </div>
             <p className="mt-3 text-[0.54rem] tracking-[0.12em] text-ash/85 uppercase">
-              {site.instagramHandle}
+              WhatsApp · {site.phoneDisplay}
             </p>
           </div>
 
@@ -143,13 +142,17 @@ export function SiteFooter() {
               </li>
               <li>
                 <a
-                  href={site.instagramUrl}
+                  href={generalWhatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-start gap-2 transition-colors hover:text-lime"
                 >
-                  <InstagramIcon size={13} className="mt-0.5 shrink-0 text-lime" />
-                  {site.instagramHandle}
+                  <MessageCircle
+                    size={13}
+                    className="mt-0.5 shrink-0 text-lime"
+                    aria-hidden="true"
+                  />
+                  WhatsApp · {site.phoneFormatted}
                 </a>
               </li>
             </ul>
@@ -158,12 +161,12 @@ export function SiteFooter() {
 
         <div className="flex flex-col justify-between gap-4 border-t border-white/8 py-6 pb-24 sm:flex-row sm:items-center sm:pb-6">
           <p className="text-[0.63rem] leading-relaxed text-ash/85">
-            © {new Date().getFullYear()} GOOD SHAPE (Health &amp; Fitness
-            Studio). All rights reserved.
+            © {new Date().getFullYear()} ONE&apos;MORE REP FITNESS GYM UNISEX.
+            All rights reserved.
           </p>
           <div className="flex items-center gap-5">
             <span className="text-[0.58rem] font-semibold tracking-[0.14em] text-ash/85 uppercase">
-              Maharaj Nagar · Lakhimpur Kheri
+              Police Line · Lakhimpur
             </span>
             <a
               href="#home"

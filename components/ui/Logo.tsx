@@ -11,7 +11,7 @@ export function Logo({
   return (
     <Link
       href="#home"
-      title="GOOD SHAPE — back to top"
+      title="ONE'MORE REP FITNESS GYM UNISEX — back to top"
       className="group flex items-center gap-3"
     >
       <span className="relative flex h-10 w-10 shrink-0 items-center justify-center bg-lime text-ink transition-transform duration-300 group-hover:-rotate-6">
@@ -23,7 +23,7 @@ export function Logo({
             light ? "text-chalk" : "text-ink"
           }`}
         >
-          GOOD <span className="text-lime">SHAPE</span>
+          ONE&apos;MORE <span className="text-lime">REP</span>
         </span>
         {!compact && (
           <span
@@ -31,7 +31,7 @@ export function Logo({
               light ? "text-ash" : "text-ink/55"
             }`}
           >
-            Health &amp; Fitness Studio
+            Fitness Gym Unisex
           </span>
         )}
       </span>

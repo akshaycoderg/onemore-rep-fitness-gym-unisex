@@ -22,7 +22,7 @@ export function Trainers() {
                   <span className="text-lime">Right Guidance.</span>
                 </>
               }
-              intro="Approachable support for your first session or your heaviest lift — with form, consistency and confidence at the centre."
+              intro="Draft trainer profiles — no coach names, qualifications or experience are claimed. Confirm details with the owner."
               align="center"
             />
           </div>
@@ -41,7 +41,7 @@ export function Trainers() {
               <div className="image-shine relative aspect-[4/5] overflow-hidden">
                 <Image
                   src={trainer.image}
-                  alt={`Illustrative training guidance image for ${trainer.role} — demo profile.`}
+                  alt="Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — draft coach profile."
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="object-cover grayscale-[35%] transition-all duration-700 ease-out group-hover:scale-[1.04] group-hover:grayscale-0"
@@ -50,7 +50,7 @@ export function Trainers() {
 
                 <span className="absolute top-4 left-4 inline-flex items-center gap-1.5 border border-white/20 bg-ink/65 px-2.5 py-1.5 text-[0.53rem] font-semibold tracking-[0.13em] text-chalk/75 uppercase backdrop-blur-sm">
                   <BadgeCheck size={11} className="text-lime" aria-hidden="true" />
-                  Demo profile
+                  Draft profile
                 </span>
 
                 <div className="absolute right-5 bottom-5 left-5">
@@ -83,9 +83,9 @@ export function Trainers() {
 
         <div className="mt-8 flex flex-col justify-between gap-3 border border-white/8 bg-panel/50 px-5 py-4 sm:flex-row sm:items-center">
           <p className="text-[0.68rem] leading-relaxed text-ash/85">
-            These are sample role-based profiles created for this website. No
-            qualifications or experience are claimed. Replace with real coach
-            details before launch.
+            These are draft placeholder profiles. No coach names,
+            qualifications or experience are claimed. Replace with real,
+            confirmed coach details before publication.
           </p>
           <a
             href={generalWhatsappUrl}

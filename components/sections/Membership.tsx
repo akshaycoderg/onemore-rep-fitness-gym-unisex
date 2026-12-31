@@ -21,7 +21,7 @@ export function Membership() {
                   <span className="text-lime">Commitment.</span>
                 </>
               }
-              intro="Straightforward membership options for every stage — from a single visit to a full year of training."
+              intro="Draft membership options — confirm current plans, benefits and pricing with the owner."
             />
           </div>
           <div
@@ -34,7 +34,7 @@ export function Membership() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-lime" />
             </span>
             <p className="text-[0.62rem] font-semibold tracking-[0.14em] text-chalk/80 uppercase">
-              Admissions open · Walk in today
+              Details on request · Contact us
             </p>
           </div>
         </div>
@@ -121,11 +121,12 @@ export function Membership() {
 
         <div className="mt-6 flex flex-col justify-between gap-3 border-t border-white/8 pt-5 sm:flex-row sm:items-center">
           <p className="text-[0.68rem] leading-relaxed text-ash/85">
-            Membership pricing is not listed here. Please confirm current plans
-            and prices at the GOOD SHAPE front desk.
+            Monthly membership starting from ₹1,200 is a placeholder. Confirm
+            current plans and prices with ONE&apos;MORE REP FITNESS GYM UNISEX
+            before publication.
           </p>
           <p className="shrink-0 text-[0.6rem] font-semibold tracking-[0.14em] text-lime/80 uppercase">
-            Contact the gym for current details
+            Placeholder · Confirm with owner
           </p>
         </div>
       </div>

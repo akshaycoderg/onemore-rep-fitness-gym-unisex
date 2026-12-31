@@ -63,7 +63,7 @@ export function SiteHeader() {
           <div className="flex shrink-0 items-center gap-5">
             <p className="hidden items-center gap-2 lg:flex">
               <Clock size={12} className="text-lime" aria-hidden="true" />
-              Mon–Sat · See opening hours
+              Mon–Sat · Hours (draft)
             </p>
             <a
               href={site.phoneHref}
@@ -108,7 +108,7 @@ export function SiteHeader() {
               href={generalWhatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Message GOOD SHAPE on WhatsApp"
+              aria-label="Message ONE'MORE REP FITNESS GYM UNISEX on WhatsApp"
               className="hidden h-11 w-11 items-center justify-center border border-white/15 text-chalk transition-colors hover:border-lime hover:text-lime sm:flex xl:hidden 2xl:flex"
             >
               <MessageCircle size={17} aria-hidden="true" />

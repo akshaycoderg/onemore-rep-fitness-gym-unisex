@@ -37,7 +37,7 @@ export function EnquiryForm() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length > 0) return;
 
-    const text = `Hello GOOD SHAPE, I have an enquiry.\n\nName: ${values.name.trim()}\nPhone: ${values.phone.trim()}\nMessage: ${values.message.trim()}`;
+    const text = `Hello ONE'MORE REP FITNESS GYM UNISEX, I have an enquiry.\n\nName: ${values.name.trim()}\nPhone: ${values.phone.trim()}\nMessage: ${values.message.trim()}`;
     const url = whatsappUrl(text);
     setSentUrl(url);
     window.open(url, "_blank", "noopener,noreferrer");

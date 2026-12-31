@@ -1,10 +1,10 @@
 const words = [
   "Strength Training",
   "Cardio Training",
-  "Zumba",
-  "Yoga & Conditioning",
-  "Personal Training",
-  "Lakhimpur Kheri",
+  "Guided Workouts",
+  "Unisex Fitness",
+  "ONE'MORE REP",
+  "Lakhimpur",
 ];
 
 export function MarqueeBand() {

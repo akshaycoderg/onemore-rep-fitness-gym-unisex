@@ -1,12 +1,12 @@
 import Image from "next/image";
-import { Clock, MapPin, Phone, Users } from "lucide-react";
+import { MapPin, MessageSquare, Phone, Star, Users } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { site } from "@/lib/site";
+import { site, stats } from "@/lib/site";
 
 const highlights = [
-  { icon: Users, value: "Unisex", label: "Fitness studio" },
-  { icon: MapPin, value: "Maharaj Nagar", label: "Lakhimpur Kheri" },
-  { icon: Clock, value: "Mon – Sat", label: "See full schedule" },
+  { icon: Users, value: "Unisex", label: "Fitness Facility" },
+  { icon: Star, value: stats.rating, label: "Google Rating" },
+  { icon: MessageSquare, value: stats.reviews, label: "Google Reviews" },
 ];
 
 export function Hero() {
@@ -16,8 +16,8 @@ export function Hero() {
       className="relative flex min-h-[100svh] flex-col overflow-hidden bg-ink pt-[6.5rem] sm:pt-[8rem]"
     >
       <Image
-        src="/images/hero.jpg"
-        alt="Athlete training with a barbell in a gym."
+        src="/images/hero-omr.jpg"
+        alt="Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX."
         fill
         preload
         sizes="100vw"
@@ -33,11 +33,11 @@ export function Hero() {
       <div className="container-gm relative flex flex-1 items-center py-12 sm:py-16">
         <div className="max-w-[52rem]">
           <div className="fade-rise flex flex-wrap items-center gap-3">
-            <span className="eyebrow">Maharaj Nagar · Lakhimpur Kheri</span>
+            <span className="eyebrow">Police Line · Lakhimpur</span>
             <span className="hidden h-px w-8 bg-white/20 sm:block" />
             <span className="flex items-center gap-1.5 text-[0.62rem] font-semibold tracking-[0.16em] text-ash uppercase">
               <MapPin size={12} className="text-lime" aria-hidden="true" />
-              Near Vikas Bhawan
+              Kheri Club Rd
             </span>
           </div>
 
@@ -53,10 +53,10 @@ export function Hero() {
           </h1>
 
           <p className="fade-rise mt-6 max-w-lg text-[1.02rem] leading-7 text-chalk/72 sm:text-lg [--fade-delay:180ms]">
-            Your fitness journey starts at GOOD SHAPE (Health &amp; Fitness
-            Studio). Experience a motivating workout environment with modern
-            equipment, professional guidance, and fitness programs designed to
-            help you become stronger, healthier, and more confident.
+            {site.tagline} ONE&apos;MORE REP FITNESS GYM UNISEX is a unisex
+            fitness center on Kheri Club Road, behind Company Garden, near
+            Police Line. Call or WhatsApp us for membership and training
+            details.
           </p>
 
           <div className="fade-rise mt-7 inline-flex items-center gap-3 border border-white/12 bg-white/[0.055] px-3.5 py-2.5 backdrop-blur-md [--fade-delay:240ms]">
@@ -64,7 +64,7 @@ export function Hero() {
               <Users size={13} aria-hidden="true" />
             </span>
             <span className="text-[0.7rem] font-semibold tracking-[0.05em] text-chalk">
-              Unisex Gym &amp; Fitness Studio
+              {site.category}
             </span>
           </div>
 

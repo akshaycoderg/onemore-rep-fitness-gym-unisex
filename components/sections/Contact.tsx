@@ -7,7 +7,6 @@ import {
   Phone,
 } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
-import { InstagramIcon } from "@/components/ui/InstagramIcon";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { EnquiryForm } from "@/components/forms/EnquiryForm";
 import { generalWhatsappUrl, site } from "@/lib/site";
@@ -26,7 +25,7 @@ export function Contact() {
                 <span className="text-lime">FITNESS JOURNEY?</span>
               </>
             }
-            intro="Take the first step towards a healthier and stronger you. Visit GOOD SHAPE or contact us to learn more about membership and training options."
+            intro="Visit ONE'MORE REP FITNESS GYM UNISEX or contact us to learn more about membership and training options."
           />
         </div>
 
@@ -42,13 +41,13 @@ export function Contact() {
               </span>
               <div className="min-w-0">
                 <p className="text-[0.56rem] font-semibold tracking-[0.2em] text-ash uppercase">
-                  Call GOOD SHAPE
+                  Call ONE&apos;MORE REP FITNESS GYM UNISEX
                 </p>
                 <p className="mt-1.5 font-display text-[1.6rem] leading-none tracking-wide text-chalk transition-colors group-hover:text-lime">
                   {site.phoneDisplay}
                 </p>
                 <p className="mt-1.5 text-[0.68rem] text-ash">
-                  Tap to call from your phone
+                  {site.phoneFormatted} · Tap to call from your phone
                 </p>
               </div>
             </a>
@@ -98,7 +97,9 @@ export function Contact() {
                     <dt className="text-[0.78rem] text-chalk/75">{entry.day}</dt>
                     <dd
                       className={`text-[0.78rem] font-semibold ${
-                        entry.time === "Closed" ? "text-ash/85" : "text-lime"
+                        entry.time.startsWith("Closed")
+                          ? "text-ash/85"
+                          : "text-lime"
                       }`}
                     >
                       {entry.time}
@@ -107,7 +108,8 @@ export function Contact() {
                 ))}
               </dl>
               <p className="mt-3 text-[0.64rem] text-ash/85">
-                Please confirm holiday hours directly with GOOD SHAPE.
+                Opening hours are a draft — confirm directly with
+                ONE&apos;MORE REP FITNESS GYM UNISEX.
               </p>
             </div>
 
@@ -126,14 +128,14 @@ export function Contact() {
                 WhatsApp Us
               </ButtonLink>
               <ButtonLink
-                href={site.instagramUrl}
+                href={site.mapsDirectionsUrl}
                 external
                 variant="outline"
                 arrow={false}
                 className="sm:col-span-2"
               >
-                <InstagramIcon size={14} />
-                Follow Us on Instagram
+                <Navigation size={14} aria-hidden="true" />
+                Open in Google Maps
               </ButtonLink>
             </div>
           </div>
@@ -156,7 +158,7 @@ export function Contact() {
             </div>
             <p className="mt-3 max-w-md text-[0.8rem] leading-relaxed text-ash">
               Share your details and we&apos;ll open WhatsApp with a pre-filled
-              message. It&apos;s the fastest way to reach the studio.
+              message. It&apos;s the fastest way to reach the gym.
             </p>
             <div className="mt-6">
               <EnquiryForm />
@@ -171,7 +173,7 @@ export function Contact() {
           <div className="flex flex-col justify-between gap-2 border-b border-white/10 bg-panel px-5 py-3.5 sm:flex-row sm:items-center">
             <p className="flex items-center gap-2 text-[0.62rem] font-semibold tracking-[0.14em] text-chalk/75 uppercase">
               <Navigation size={13} className="text-lime" aria-hidden="true" />
-              Maharaj Nagar · Lakhimpur Kheri
+              Police Line · Lakhimpur
             </p>
             <a
               href={site.mapsDirectionsUrl}
@@ -185,7 +187,7 @@ export function Contact() {
           </div>
           <div className="map-frame h-[18rem] sm:h-[22rem]">
             <iframe
-              title="Map showing the approximate GOOD SHAPE location in Maharaj Nagar, Lakhimpur Kheri"
+              title="Map showing the ONE'MORE REP FITNESS GYM UNISEX location in Lakhimpur"
               src={site.mapsEmbedUrl}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
@@ -193,8 +195,8 @@ export function Contact() {
             />
           </div>
           <p className="border-t border-white/8 bg-panel px-5 py-3 text-[0.58rem] leading-relaxed text-ash/85">
-            Map is a location reference for GOOD SHAPE. Use Get Directions for
-            the exact pin.
+            Map is a location reference for ONE&apos;MORE REP FITNESS GYM
+            UNISEX. Open in Google Maps for the exact pin.
           </p>
         </div>
       </div>

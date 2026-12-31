@@ -1,39 +1,45 @@
 export const site = {
-  name: "GOOD SHAPE",
-  fullName: "GOOD SHAPE (Health & Fitness Studio)",
-  category: "Unisex Gym & Fitness Studio",
-  tagline: "Your Fitness. Your Strength. Your Journey.",
-  phoneDisplay: "+91 88875 97428",
-  phoneHref: "tel:+918887597428",
-  whatsappNumber: "918887597428",
-  instagramHandle: "@goodshape.hfs",
-  instagramUrl: "https://www.instagram.com/goodshape.hfs/",
+  name: "ONE'MORE REP",
+  fullName: "ONE'MORE REP FITNESS GYM UNISEX",
+  category: "Unisex Fitness Center",
+  tagline: "Strength, Conditioning & Unisex Training in Lakhimpur.",
+  phoneDisplay: "+91 77839 44135",
+  phoneFormatted: "077839 44135",
+  phoneHref: "tel:+917783944135",
+  whatsappNumber: "917783944135",
   address:
-    "Kheri Road, Near Vikas Bhawan and Style Bazaar, Maharaj Nagar, Lakhimpur, Uttar Pradesh – 262701, India",
-  addressShort: "Maharaj Nagar, Lakhimpur Kheri",
+    "Kheri Club Rd, behind Company Garden, Police Line, Lakhimpur, Uttar Pradesh 262701, India",
+  addressShort: "Police Line, Lakhimpur",
+  // Draft hours supplied for initial content; confirm with the owner before publication.
   hours: [
-    { day: "Monday", time: "6:00 AM – 10:00 PM" },
-    { day: "Tuesday", time: "6:00 AM – 10:00 PM" },
-    { day: "Wednesday", time: "6:00 AM – 10:00 PM" },
-    { day: "Thursday", time: "6:00 AM – 10:00 PM" },
-    { day: "Friday", time: "6:00 AM – 10:00 PM" },
-    { day: "Saturday", time: "6:00 AM – 10:00 PM" },
-    { day: "Sunday", time: "Closed" },
+    { day: "Monday", time: "5:30 AM – 10:00 PM (draft)" },
+    { day: "Tuesday", time: "5:30 AM – 10:00 PM (draft)" },
+    { day: "Wednesday", time: "5:30 AM – 10:00 PM (draft)" },
+    { day: "Thursday", time: "5:30 AM – 10:00 PM (draft)" },
+    { day: "Friday", time: "5:30 AM – 10:00 PM (draft)" },
+    { day: "Saturday", time: "5:30 AM – 10:00 PM (draft)" },
+    { day: "Sunday", time: "Closed (draft; confirm with owner)" },
   ],
-  // Google Maps search for the studio. Replace with the official Google Business
-  // Profile review URL when it is available.
-  googleReviewsUrl:
-    "https://www.google.com/maps/search/?api=1&query=GOOD+SHAPE+Health+%26+Fitness+Studio+Maharaj+Nagar+Lakhimpur+Kheri",
+  // Official Google Maps short link supplied for this gym.
+  mapsUrl: "https://maps.app.goo.gl/9osLhCx6f4TTSRrk6",
+  googleReviewsUrl: "https://maps.app.goo.gl/9osLhCx6f4TTSRrk6",
+  mapsDirectionsUrl: "https://maps.app.goo.gl/9osLhCx6f4TTSRrk6",
   mapsEmbedUrl:
-    "https://www.google.com/maps?q=GOOD%20SHAPE%20Health%20%26%20Fitness%20Studio%2C%20Kheri%20Road%2C%20Maharaj%20Nagar%2C%20Lakhimpur%2C%20Uttar%20Pradesh%20262701&output=embed",
-  mapsDirectionsUrl:
-    "https://www.google.com/maps/search/?api=1&query=GOOD+SHAPE+Health+%26+Fitness+Studio%2C+Kheri+Road%2C+Maharaj+Nagar%2C+Lakhimpur%2C+Uttar+Pradesh+262701",
+    "https://www.google.com/maps?q=ONE%27MORE+REP+FITNESS+GYM+UNISEX%2C+Kheri+Club+Rd%2C+behind+Company+Garden%2C+Police+Line%2C+Lakhimpur%2C+Uttar+Pradesh+262701&output=embed",
+} as const;
+
+/** Website statistics supplied for the initial site content. */
+export const stats = {
+  rating: "4.8/5",
+  ratingLabel: "4.8/5 Google Rating",
+  reviews: "43+",
+  reviewsLabel: "43+ Google Reviews",
+  facility: "Unisex Fitness Facility",
+  coaching: "Daily Coaching (draft; confirm with owner)",
 } as const;
 
 export const aboutParagraphs = [
-  "GOOD SHAPE (Health & Fitness Studio) is a unisex fitness destination designed to make fitness accessible, motivating, and enjoyable.",
-  "With modern and well-maintained equipment, a clean workout environment, and supportive trainers, we provide an atmosphere where beginners and experienced fitness enthusiasts can work towards their goals.",
-  "Whether your focus is strength, endurance, weight management, or overall fitness, GOOD SHAPE is here to support your journey.",
+  "ONE'MORE REP FITNESS GYM UNISEX is a unisex fitness center located on Kheri Club Road, behind Company Garden, near Police Line, Lakhimpur. The gym provides a fitness environment focused on strength training, cardio and guided workouts for individuals looking to improve their fitness and overall well-being.",
 ];
 
 export const navLinks = [
@@ -53,7 +59,7 @@ export function whatsappUrl(message: string) {
 }
 
 const generalMessage =
-  "Hello GOOD SHAPE, I would like to know more about your gym, programs and membership options.";
+  "Hello ONE'MORE REP FITNESS GYM UNISEX, I would like to know more about membership and training options.";
 
 export const generalWhatsappUrl = whatsappUrl(generalMessage);
 
@@ -69,9 +75,9 @@ export type Plan = {
 };
 
 /**
- * Membership prices are not published for this site. Each plan shows
- * "Contact for pricing" and messages are passed through encodeURIComponent()
- * by whatsappUrl().
+ * Only the monthly starting price (₹1,200) was supplied, and it is a
+ * placeholder to confirm before publication. All other plan prices and
+ * benefits are draft content. Messages are encoded by whatsappUrl().
  */
 export const plans: Plan[] = [
   {
@@ -79,83 +85,82 @@ export const plans: Plan[] = [
     name: "Daily Pass",
     price: "Contact",
     unit: "for Pricing",
-    note: "Try the studio with a single-day visit.",
+    note: "Draft plan — confirm availability and pricing with the owner.",
     features: [
-      "Gym Floor Access",
-      "Strength & Weight Training",
-      "Cardio & Endurance",
+      "Strength training focus",
+      "Cardio focus",
+      "Draft benefits — confirm with owner",
     ],
     message:
-      "Hello GOOD SHAPE, I am interested in your Daily Pass membership. Please share the membership price and joining details.",
+      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in a Daily Pass. Please share availability, pricing and joining details.",
   },
   {
     id: "monthly",
     name: "Monthly Plan",
-    price: "Contact",
-    unit: "for Pricing",
-    note: "A flexible way to build a routine.",
+    price: "₹1,200",
+    unit: "starting / month",
+    note: "Placeholder price — confirm before publication.",
     features: [
-      "Full Gym Access",
-      "Strength & Weight Training",
-      "Cardio & Endurance",
-      "General Fitness Training",
+      "Strength training focus",
+      "Cardio focus",
+      "Guided workouts focus",
+      "Draft benefits — confirm with owner",
     ],
     popular: true,
     message:
-      "Hello GOOD SHAPE, I am interested in your Monthly Plan membership. Please share the membership price and joining details.",
+      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in the Monthly Plan starting from ₹1,200 (placeholder). Please confirm the current price and joining details.",
   },
   {
     id: "half-yearly",
     name: "Half-Yearly Plan",
     price: "Contact",
     unit: "for Pricing",
-    note: "For members planning longer-term training.",
+    note: "Draft plan — confirm availability and pricing with the owner.",
     features: [
-      "Full Gym Access",
-      "Strength & Weight Training",
-      "Cardio & Endurance",
-      "Weight Management",
+      "Strength training focus",
+      "Cardio focus",
+      "Guided workouts focus",
+      "Draft benefits — confirm with owner",
     ],
     message:
-      "Hello GOOD SHAPE, I am interested in your Half-Yearly Plan membership. Please share the membership price and joining details.",
+      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in a Half-Yearly Plan. Please share availability, pricing and joining details.",
   },
   {
     id: "annual",
     name: "Annual Plan",
     price: "Contact",
     unit: "for Pricing",
-    note: "For long-term fitness goals.",
+    note: "Draft plan — confirm availability and pricing with the owner.",
     features: [
-      "Full Gym Access",
-      "Strength & Weight Training",
-      "Cardio & Endurance",
-      "Personal Training Options",
+      "Strength training focus",
+      "Cardio focus",
+      "Guided workouts focus",
+      "Draft benefits — confirm with owner",
     ],
     message:
-      "Hello GOOD SHAPE, I am interested in your Annual Plan membership. Please share the membership price and joining details.",
+      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in an Annual Plan. Please share availability, pricing and joining details.",
   },
 ];
 
 export const features = [
   {
     number: "01",
-    title: "Modern Workout Equipment",
-    description:
-      "Modern and well-maintained equipment for structured strength, cardio and conditioning sessions.",
-    icon: "dumbbell",
-  },
-  {
-    number: "02",
-    title: "Supportive Trainers",
-    description:
-      "Supportive and attentive trainers who help beginners and experienced members alike.",
+    title: "Daily Coaching (draft)",
+    description: `Website statistic: ${stats.coaching}.`,
     icon: "users",
   },
   {
-    number: "03",
-    title: "Unisex Environment",
+    number: "02",
+    title: "Strength & Cardio",
     description:
-      "A clean, motivating and inclusive studio for every fitness level.",
+      "The gym's stated focus includes strength training and cardio for overall fitness and well-being.",
+    icon: "dumbbell",
+  },
+  {
+    number: "03",
+    title: "Guided Workouts",
+    description:
+      "Guided workouts are part of the supplied gym description. Contact us to confirm what is currently offered.",
     icon: "heart",
   },
 ];
@@ -167,98 +172,100 @@ export type Program = {
   tag: string;
 };
 
+/** Program cards 1–4 reflect the supplied description; 5–7 are draft slots. */
 export const programs: Program[] = [
   {
     title: "Strength Training",
     description:
-      "Build strength, improve muscle development, and work towards a stronger physique with dedicated strength training facilities.",
-    image: "/images/program-1.jpg",
+      "Draft training description based on the gym's stated focus on strength training. Confirm exact sessions with the owner.",
+    image: "/images/program-1-omr.jpg",
     tag: "Strength",
   },
   {
     title: "Cardio Training",
     description:
-      "Improve cardiovascular endurance and overall fitness through effective cardio workouts.",
-    image: "/images/program-2.jpg",
+      "Draft training description based on the gym's stated focus on cardio. Confirm exact sessions with the owner.",
+    image: "/images/program-2-omr.jpg",
     tag: "Cardio",
   },
   {
-    title: "Zumba",
+    title: "Guided Workouts",
     description:
-      "Enjoy energetic dance-based workouts that combine movement, music, and fitness.",
-    image: "/images/program-3.jpg",
-    tag: "Dance fitness",
+      "Draft training description based on the gym's stated focus on guided workouts. Confirm format with the owner.",
+    image: "/images/program-3-omr.jpg",
+    tag: "Guided",
   },
   {
-    title: "Yoga & Conditioning",
+    title: "Unisex Training",
     description:
-      "Improve flexibility, mobility, balance, and overall physical conditioning.",
-    image: "/images/program-4.jpg",
-    tag: "Mobility",
+      "Draft program slot for a unisex fitness environment. Confirm the current schedule and format with the owner.",
+    image: "/images/program-4-omr.jpg",
+    tag: "Unisex",
   },
   {
-    title: "Outdoor Workouts",
+    title: "Program 05 (Draft)",
     description:
-      "Add variety to your fitness routine with outdoor workout activities.",
-    image: "/images/program-5.jpg",
-    tag: "Outdoor",
+      "Placeholder program slot. Replace with confirmed program details from the owner.",
+    image: "/images/program-5-omr.jpg",
+    tag: "Draft",
   },
   {
-    title: "Personal Training",
+    title: "Program 06 (Draft)",
     description:
-      "Get individual attention and fitness guidance through personal training options.",
-    image: "/images/program-6.jpg",
-    tag: "One-to-one",
+      "Placeholder program slot. Replace with confirmed program details from the owner.",
+    image: "/images/program-6-omr.jpg",
+    tag: "Draft",
   },
   {
-    title: "Online Fitness Classes",
+    title: "Program 07 (Draft)",
     description:
-      "Access online fitness classes with the applicable membership.",
-    image: "/images/program-7.jpg",
-    tag: "Online",
+      "Placeholder program slot. Replace with confirmed program details from the owner.",
+    image: "/images/program-7-omr.jpg",
+    tag: "Draft",
   },
 ];
 
 export const amenities = [
-  "Modern workout equipment",
-  "Well-maintained gym machines",
-  "Clean and organized workout environment",
-  "Supportive and attentive trainers",
-  "CCTV surveillance",
-  "First-aid availability",
-  "Personal training options",
-  "Shower facilities",
-  "Restrooms",
-  "Wheelchair-accessible entrance and parking",
-  "On-site and street parking",
-  "Digital payment facilities",
+  "Unisex fitness center",
+  "Strength training focus (per gym description)",
+  "Cardio training focus (per gym description)",
+  "Guided workouts focus (per gym description)",
+  "Draft facility 01 — confirm with owner",
+  "Draft facility 02 — confirm with owner",
+  "Draft facility 03 — confirm with owner",
+  "Draft facility 04 — confirm with owner",
+  "Draft facility 05 — confirm with owner",
+  "Draft facility 06 — confirm with owner",
+  "Draft facility 07 — confirm with owner",
+  "Draft facility 08 — confirm with owner",
 ];
 
 export const whyChoose = [
-  "Modern and well-maintained equipment.",
-  "Clean and motivating environment.",
-  "Supportive fitness trainers.",
-  "Workout options for different fitness levels.",
-  "Personal training availability.",
-  "Safety-conscious facilities.",
-  "Unisex fitness environment.",
+  "Unisex fitness center in Lakhimpur",
+  "Kheri Club Road, behind Company Garden, near Police Line",
+  "Strength, cardio and guided workout focus",
+  "Draft reason 01 — confirm with owner",
+  "Draft reason 02 — confirm with owner",
+  "Draft reason 03 — confirm with owner",
+  "Draft reason 04 — confirm with owner",
 ];
 
+/** Placeholder role cards — no coach names, experience or qualifications are claimed. */
 export const trainers = [
   {
-    role: "Strength Coach",
-    focus: "Sample profile — add coach name, experience and certifications.",
-    image: "/images/trainer-1.jpg",
+    role: "Draft Profile 01",
+    focus: "Placeholder — add real coach details after owner confirmation.",
+    image: "/images/trainer-1-omr.jpg",
   },
   {
-    role: "Fitness Coach",
-    focus: "Sample profile — add coach name, experience and certifications.",
-    image: "/images/trainer-2.jpg",
+    role: "Draft Profile 02",
+    focus: "Placeholder — add real coach details after owner confirmation.",
+    image: "/images/trainer-2-omr.jpg",
   },
   {
-    role: "Conditioning Coach",
-    focus: "Sample profile — add coach name, experience and certifications.",
-    image: "/images/trainer-3.jpg",
+    role: "Draft Profile 03",
+    focus: "Placeholder — add real coach details after owner confirmation.",
+    image: "/images/trainer-3-omr.jpg",
   },
 ];
 
@@ -275,132 +282,133 @@ export type Transformation = {
 };
 
 /**
- * Illustrative before/after pairs supplied as a single 2x2 collage sheet and
- * split into individual layers. These are NOT verified member results.
- * Replace the JPG files in public/images/transformations/ (before-1.jpg /
- * after-1.jpg, etc.) with consented real photographs before presenting them
- * as genuine results. Keep both images in a pair the same aspect ratio.
+ * Sample images supplied for this website, paired to preserve the interactive
+ * before/after sliders. These are illustrative visuals only, NOT verified
+ * member results. Replace the JPGs in public/images/transformations/ with
+ * consented real photographs before presenting them as genuine results.
  */
 export const transformations: Transformation[] = [
   {
     id: "transformation-1",
-    title: "Skinny to Muscular",
-    category: "Muscle Gain",
+    title: "Strength & Conditioning",
+    category: "Illustrative",
     description:
-      "Focused resistance training for members working towards a stronger, more developed physique.",
-    before: "/images/transformations/before-1.jpg",
-    after: "/images/transformations/after-1.jpg",
+      "Sample comparison visual only. Replace with a consented member photograph before publication.",
+    before: "/images/transformations/before-1-omr.jpg",
+    after: "/images/transformations/after-1-omr.jpg",
     beforeAlt:
-      "Illustrative before visual for the skinny to muscular transformation — not a verified member result.",
+      "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result.",
     afterAlt:
-      "Illustrative after visual for the skinny to muscular transformation — not a verified member result.",
+      "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result.",
   },
   {
     id: "transformation-2",
-    title: "Fat Loss Transformation",
-    category: "Fat Loss",
+    title: "Cardio & Endurance",
+    category: "Illustrative",
     description:
-      "Structured training and conditioning for members working towards a leaner, athletic physique.",
-    before: "/images/transformations/before-2.jpg",
-    after: "/images/transformations/after-2.jpg",
+      "Sample comparison visual only. Replace with a consented member photograph before publication.",
+    before: "/images/transformations/before-2-omr.jpg",
+    after: "/images/transformations/after-2-omr.jpg",
     beforeAlt:
-      "Illustrative before visual for the fat loss transformation — not a verified member result.",
+      "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result.",
     afterAlt:
-      "Illustrative after visual for the fat loss transformation — not a verified member result.",
+      "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result.",
   },
   {
     id: "transformation-3",
-    title: "Fitness Transformation",
-    category: "Fat Loss",
+    title: "Consistency & Fitness",
+    category: "Illustrative",
     description:
-      "Supportive coaching and conditioning for members working towards a leaner, fitter physique.",
-    before: "/images/transformations/before-3.jpg",
-    after: "/images/transformations/after-3.jpg",
+      "Sample comparison visual only. Replace with a consented member photograph before publication.",
+    before: "/images/transformations/before-3-omr.jpg",
+    after: "/images/transformations/after-3-omr.jpg",
     beforeAlt:
-      "Illustrative before visual for the fitness transformation — not a verified member result.",
+      "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result.",
     afterAlt:
-      "Illustrative after visual for the fitness transformation — not a verified member result.",
+      "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result.",
   },
   {
     id: "transformation-4",
-    title: "Strength & Muscle Gain",
-    category: "Muscle Gain",
-    extraCategory: "Strength Training",
+    title: "Unisex Training",
+    category: "Illustrative",
+    extraCategory: "Draft visual",
     description:
-      "Strength-focused training for members working towards a toned, visibly stronger physique.",
-    before: "/images/transformations/before-4.jpg",
-    after: "/images/transformations/after-4.jpg",
+      "Sample comparison visual only. Replace with a consented member photograph before publication.",
+    before: "/images/transformations/before-4-omr.jpg",
+    after: "/images/transformations/after-4-omr.jpg",
     beforeAlt:
-      "Illustrative before visual for the strength and muscle gain transformation — not a verified member result.",
+      "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result.",
     afterAlt:
-      "Illustrative after visual for the strength and muscle gain transformation — not a verified member result.",
+      "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result.",
   },
 ];
 
 /**
- * Genuine Google reviews supplied by the business. Quotes are reproduced as
- * provided; no rating or review count is displayed because none was supplied.
+ * Temporary placeholder testimonials supplied for initial content. They are
+ * explicitly marked as unverified samples and must not be presented as genuine
+ * Google customer reviews. The third card reserves space for a real review.
  */
 export const reviews = [
   {
-    name: "Parth Pandey",
-    initials: "PP",
-    quote:
-      "This gym is truly one of the best and most exceptional places to train. The environment is highly motivating, the equipment is modern and well-maintained, and the trainers are knowledgeable and supportive.",
+    name: "Aman Verma",
+    initials: "AV",
+    quote: "Solid equipment and motivating crowd near Police Line.",
+    status: "Sample · Not verified",
   },
   {
-    name: "Arya Mehrotra",
-    initials: "AM",
-    quote:
-      "I've been working out at this gym for a few months now, and the experience has been absolutely amazing. The equipment is top-notch, the environment is clean, and the trainers genuinely support your fitness journey.",
+    name: "Pooja Mishra",
+    initials: "PM",
+    quote: "Clean floor and helpful trainers for beginners.",
+    status: "Sample · Not verified",
   },
   {
-    name: "Iqra Siddiqui",
-    initials: "IS",
+    name: "Reserved for verified review",
+    initials: "—",
     quote:
-      "Good Shape Gym offers a motivating atmosphere, excellent service, modern machines, and high cleanliness standards. The owner is dedicated and approachable, ensuring quality facilities.",
+      "Placeholder slot. Replace with an actual Google review only after verifying it with the owner.",
+    status: "Placeholder",
   },
 ];
 
 export const gallery = [
   {
-    image: "/images/gallery-1.jpg",
-    alt: "Gym photograph from GOOD SHAPE showing the training floor and equipment.",
-    caption: "Training floor",
+    image: "/images/gallery-1-omr.jpg",
+    alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
+    caption: "Sample photo 01",
   },
   {
-    image: "/images/gallery-2.jpg",
-    alt: "Gym photograph from GOOD SHAPE showing workout equipment.",
-    caption: "Equipment",
+    image: "/images/gallery-2-omr.jpg",
+    alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
+    caption: "Sample photo 02",
   },
   {
-    image: "/images/gallery-3.jpg",
-    alt: "Gym photograph from GOOD SHAPE showing the workout area.",
-    caption: "Workout area",
+    image: "/images/gallery-3-omr.jpg",
+    alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
+    caption: "Sample photo 03",
   },
   {
-    image: "/images/gallery-4.jpg",
-    alt: "Gym photograph from GOOD SHAPE showing strength and cardio equipment.",
-    caption: "Strength zone",
+    image: "/images/gallery-4-omr.jpg",
+    alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
+    caption: "Sample photo 04",
   },
   {
-    image: "/images/gallery-5.jpg",
-    alt: "Gym photograph from GOOD SHAPE showing the studio interior.",
-    caption: "Inside the studio",
+    image: "/images/gallery-5-omr.jpg",
+    alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
+    caption: "Sample photo 05",
   },
   {
-    image: "/images/gallery-6.jpg",
-    alt: "Gym photograph showing dumbbells and free weights.",
-    caption: "Free weights",
+    image: "/images/gallery-6-omr.jpg",
+    alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
+    caption: "Sample photo 06",
   },
   {
-    image: "/images/gallery-7.jpg",
-    alt: "Gym photograph showing training equipment and accessories.",
-    caption: "The details",
+    image: "/images/gallery-7-omr.jpg",
+    alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
+    caption: "Sample photo 07",
   },
   {
-    image: "/images/gallery-8.jpg",
-    alt: "Gym photograph showing a barbell training area.",
-    caption: "Training area",
+    image: "/images/gallery-8-omr.jpg",
+    alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
+    caption: "Sample photo 08",
   },
 ];

@@ -1,6 +1,6 @@
 import { ArrowUpRight, Quote } from "lucide-react";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { reviews, site } from "@/lib/site";
+import { reviews, site, stats } from "@/lib/site";
 
 function GoogleWord() {
   return (
@@ -34,7 +34,7 @@ export function Reviews() {
                   <span className="text-lime">Members Say.</span>
                 </>
               }
-              intro="Genuine feedback from members, shared publicly on Google."
+              intro="Google rating and review count as supplied. Sample testimonials below are clearly marked and not verified customer reviews."
             />
           </div>
 
@@ -50,10 +50,11 @@ export function Reviews() {
                     Google reviews
                   </p>
                   <p className="mt-3 font-display text-[2rem] leading-none tracking-tight text-chalk">
-                    Member Feedback
+                    {stats.rating}
                   </p>
                   <p className="mt-2 max-w-[18ch] text-[0.7rem] leading-relaxed text-ash">
-                    Real reviews shared publicly on Google.
+                    {stats.reviews} Google Reviews · see the listing on Google
+                    Maps.
                   </p>
                 </div>
                 <div className="border border-white/12 bg-white/[0.04] px-2.5 py-2">
@@ -67,11 +68,12 @@ export function Reviews() {
                 rel="noopener noreferrer"
                 className="btn btn-lime btn-sm mt-6 w-full"
               >
-                Find us on Google Maps
+                View on Google Maps
                 <ArrowUpRight size={14} aria-hidden="true" />
               </a>
               <p className="mt-3 text-center text-[0.58rem] leading-relaxed text-ash/85">
-                Opens a Google Maps search for GOOD SHAPE
+                Opens the supplied ONE&apos;MORE REP FITNESS GYM UNISEX location
+                on Google Maps
               </p>
             </div>
           </div>
@@ -89,7 +91,7 @@ export function Reviews() {
             >
               <div className="flex items-center justify-between">
                 <span className="flex items-center gap-2 border border-white/12 px-2 py-1 text-[0.5rem] font-semibold tracking-[0.14em] text-ash/90 uppercase">
-                  Google review
+                  {review.status}
                 </span>
               </div>
               <Quote
@@ -109,7 +111,9 @@ export function Reviews() {
                     {review.name}
                   </p>
                   <p className="mt-0.5 text-[0.56rem] tracking-[0.08em] text-ash/85 uppercase">
-                    Review on Google
+                    {review.status === "Placeholder"
+                      ? "Awaiting verified review"
+                      : "Not a verified customer review"}
                   </p>
                 </div>
               </figcaption>
@@ -118,8 +122,10 @@ export function Reviews() {
         </div>
 
         <p className="mt-6 text-[0.62rem] leading-relaxed text-ash/85">
-          These reviews are reproduced from Google Reviews. No rating or review
-          count is displayed because none was supplied.
+          Google rating {stats.rating} and {stats.reviews} reviews are as
+          supplied. The testimonials
+          above are temporary sample placeholders, not verified customer
+          reviews — do not publish them as genuine Google reviews.
         </p>
       </div>
     </section>

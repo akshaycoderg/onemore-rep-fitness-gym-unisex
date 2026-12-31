@@ -5,7 +5,7 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
-import { site } from "@/lib/site";
+import { aboutParagraphs, site } from "@/lib/site";
 
 const anton = Anton({
   subsets: ["latin"],
@@ -23,16 +23,20 @@ const inter = Inter({
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
-  "https://good-shape-fitness-studio.vercel.app";
+  (process.env.VERCEL_URL
+    ? `https://${process.env.VERCEL_URL}`
+    : "http://localhost:3000");
+
+const pageTitle = "ONE'MORE REP FITNESS GYM UNISEX | Unisex Gym in Lakhimpur";
+const pageDescription = `${site.tagline} ONE'MORE REP FITNESS GYM UNISEX is a unisex fitness center on Kheri Club Road, behind Company Garden, near Police Line, Lakhimpur, Uttar Pradesh 262701, India.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "GOOD SHAPE Gym | Unisex Fitness Studio in Lakhimpur Kheri",
-    template: "%s | GOOD SHAPE",
+    default: pageTitle,
+    template: "%s | ONE'MORE REP",
   },
-  description:
-    "Join GOOD SHAPE Health & Fitness Studio in Maharaj Nagar, Lakhimpur Kheri. Explore strength training, cardio, Zumba, personal training, and more.",
+  description: pageDescription,
   applicationName: site.fullName,
   authors: [{ name: site.fullName }],
   creator: site.fullName,
@@ -40,40 +44,38 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   category: "fitness",
   keywords: [
-    "gym in Lakhimpur Kheri",
+    "ONE'MORE REP FITNESS GYM UNISEX",
+    "ONE'MORE REP gym Lakhimpur",
     "unisex gym Lakhimpur",
-    "GOOD SHAPE gym",
-    "GOOD SHAPE Health & Fitness Studio",
-    "fitness studio Lakhimpur Kheri",
-    "gym in Maharaj Nagar",
+    "gym in Lakhimpur Uttar Pradesh",
+    "Kheri Club Road gym",
+    "gym near Company Garden Lakhimpur",
+    "gym near Police Line Lakhimpur",
     "strength training Lakhimpur",
-    "Zumba classes Lakhimpur Kheri",
-    "personal training Lakhimpur",
-    "gym near Vikas Bhawan Lakhimpur",
+    "cardio training Lakhimpur",
+    "unisex fitness center Lakhimpur",
   ],
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: "/",
     siteName: site.fullName,
-    title: "GOOD SHAPE Gym | Unisex Fitness Studio in Lakhimpur Kheri",
-    description:
-      "Transform your body. Elevate your life. Strength, cardio, Zumba, yoga and personal training at GOOD SHAPE in Maharaj Nagar, Lakhimpur Kheri.",
+    title: pageTitle,
+    description: pageDescription,
     images: [
       {
-        url: "/images/hero.jpg",
+        url: "/images/hero-omr.jpg",
         width: 2000,
-        height: 1333,
-        alt: "GOOD SHAPE gym in Lakhimpur Kheri.",
+        height: 1328,
+        alt: "Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX.",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GOOD SHAPE Gym | Unisex Fitness Studio in Lakhimpur Kheri",
-    description:
-      "Strength, cardio, Zumba, yoga and personal training at GOOD SHAPE in Maharaj Nagar, Lakhimpur Kheri.",
-    images: ["/images/hero.jpg"],
+    title: pageTitle,
+    description: pageDescription,
+    images: ["/images/hero-omr.jpg"],
   },
   robots: {
     index: true,
@@ -100,36 +102,18 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "HealthClub",
   name: site.fullName,
-  description:
-    "GOOD SHAPE (Health & Fitness Studio) is a unisex gym and fitness studio in Maharaj Nagar, Lakhimpur Kheri, offering strength training, cardio, Zumba, yoga and conditioning, outdoor workouts, personal training and online fitness classes.",
+  description: aboutParagraphs[0],
   url: siteUrl,
-  image: `${siteUrl}/images/hero.jpg`,
-  telephone: "+918887597428",
-  sameAs: [site.instagramUrl],
+  image: `${siteUrl}/images/hero-omr.jpg`,
+  telephone: "+917783944135",
   address: {
     "@type": "PostalAddress",
-    streetAddress:
-      "Kheri Road, Near Vikas Bhawan and Style Bazaar, Maharaj Nagar",
+    streetAddress: "Kheri Club Rd, behind Company Garden, Police Line",
     addressLocality: "Lakhimpur",
     addressRegion: "Uttar Pradesh",
     postalCode: "262701",
     addressCountry: "IN",
   },
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-      ],
-      opens: "06:00",
-      closes: "22:00",
-    },
-  ],
   hasMap: site.mapsDirectionsUrl,
 };
 

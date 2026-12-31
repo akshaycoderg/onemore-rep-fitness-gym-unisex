@@ -8,8 +8,8 @@ export function TrialCta() {
     <section className="relative overflow-hidden bg-ink">
       <div className="absolute inset-0">
         <Image
-          src="/images/trial-cta.jpg"
-          alt="Gym training floor with strength equipment."
+          src="/images/trial-cta-omr.jpg"
+          alt="Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX."
           fill
           sizes="100vw"
           className="object-cover object-center"
@@ -36,9 +36,9 @@ export function TrialCta() {
             Journey <span className="text-lime">Today!</span>
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-[0.98rem] leading-7 text-chalk/70">
-            Take the first step towards a healthier and stronger you. Visit GOOD
-            SHAPE or get in touch to learn more about membership and training
-            options.
+            Visit ONE&apos;MORE REP FITNESS GYM UNISEX on Kheri Club Road,
+            behind Company Garden, near Police Line, or get in touch to learn
+            more about membership and training options.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <ButtonLink href="#membership" className="w-full sm:w-auto">

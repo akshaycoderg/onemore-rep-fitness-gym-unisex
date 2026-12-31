@@ -21,7 +21,7 @@ export function About() {
           <div className="lg:col-span-5">
             <div data-reveal className="reveal">
               <SectionHeading
-                eyebrow="About Good Shape"
+                eyebrow="About ONE'MORE REP"
                 title={
                   <>
                     More Than
@@ -93,15 +93,15 @@ export function About() {
               />
               <div className="group image-shine relative aspect-[4/5] overflow-hidden bg-panel sm:aspect-[5/4] lg:aspect-[4/5]">
                 <Image
-                  src="/images/about.jpg"
-                  alt="GOOD SHAPE gym interior with training equipment."
+                  src="/images/about-omr.jpg"
+                  alt="Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX."
                   fill
                   sizes="(max-width: 1024px) 100vw, 55vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" />
                 <div className="absolute top-5 left-5 border border-white/20 bg-ink/55 px-3 py-2 text-[0.54rem] font-semibold tracking-[0.2em] text-chalk uppercase backdrop-blur-sm">
-                  Maharaj Nagar · Lakhimpur Kheri
+                  Police Line · Lakhimpur
                 </div>
 
                 <div className="absolute right-5 bottom-5 left-5 flex items-end justify-between gap-4">
@@ -120,10 +120,10 @@ export function About() {
               </div>
               <div className="mt-4 flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
                 <p className="text-[0.58rem] tracking-[0.16em] text-ash/85 uppercase">
-                  Photographs from GOOD SHAPE
+                  Sample images supplied for ONE&apos;MORE REP FITNESS GYM UNISEX
                 </p>
                 <p className="text-[0.72rem] text-ash/85">
-                  Unisex fitness studio
+                  Unisex fitness center
                 </p>
               </div>
             </div>

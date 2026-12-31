@@ -24,10 +24,10 @@ export function Gallery() {
               eyebrow="Gallery"
               title={
                 <>
-                  Inside <span className="text-lime">GOOD SHAPE.</span>
+                  Inside <span className="text-lime">ONE&apos;MORE REP.</span>
                 </>
               }
-              intro="A look at the training floor, the equipment and the space at GOOD SHAPE."
+              intro="Sample images supplied for ONE'MORE REP FITNESS GYM UNISEX. Confirm specific facilities with the owner."
             />
           </div>
           <p
@@ -36,7 +36,7 @@ export function Gallery() {
             style={{ "--reveal-delay": "80ms" } as React.CSSProperties}
           >
             <Camera size={14} className="text-lime" aria-hidden="true" />
-            GOOD SHAPE · Lakhimpur Kheri
+            ONE&apos;MORE REP · Lakhimpur
           </p>
         </div>
 

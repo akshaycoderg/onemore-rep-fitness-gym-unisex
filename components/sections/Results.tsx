@@ -130,8 +130,9 @@ export function Results() {
         </div>
 
         <p className="mx-auto mt-6 max-w-3xl text-center text-[0.62rem] leading-relaxed text-ash/80">
-          Illustrative transformations for demonstration only. They do not
-          represent verified member results, timelines, or measurements.
+          Illustrative sample transformations for ONE&apos;MORE REP FITNESS GYM
+          UNISEX — demonstration only. They do not represent verified member
+          results, timelines, or measurements.
         </p>
       </div>
     </section>

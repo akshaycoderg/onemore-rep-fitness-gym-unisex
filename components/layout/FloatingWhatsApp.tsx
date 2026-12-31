@@ -7,7 +7,7 @@ export function FloatingWhatsApp() {
       href={generalWhatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Chat with GOOD SHAPE on WhatsApp"
+      aria-label="Chat with ONE'MORE REP FITNESS GYM UNISEX on WhatsApp"
       className="group fixed right-4 bottom-4 z-40 flex h-13 w-13 items-center justify-center rounded-full bg-lime text-ink shadow-lime transition-transform duration-300 hover:scale-105 sm:right-6 sm:bottom-6"
     >
       <span

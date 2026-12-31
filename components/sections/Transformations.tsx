@@ -4,9 +4,9 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const visuals = [
-  { image: "/images/transformation-1.jpg", label: "Strength" },
-  { image: "/images/transformation-2.jpg", label: "Consistency" },
-  { image: "/images/transformation-3.jpg", label: "Conditioning" },
+  { image: "/images/transformation-1-omr.jpg", label: "Strength" },
+  { image: "/images/transformation-2-omr.jpg", label: "Consistency" },
+  { image: "/images/transformation-3-omr.jpg", label: "Conditioning" },
 ];
 
 export function Transformations() {
@@ -37,9 +37,10 @@ export function Transformations() {
             style={{ "--reveal-delay": "80ms" } as React.CSSProperties}
           >
             <p className="ml-auto max-w-sm text-[0.68rem] leading-relaxed text-ash/85">
-              The visuals below are illustrative placeholders only. They do not
-              represent real GOOD SHAPE members, and no specific result is
-              claimed or guaranteed.
+              The visuals below are illustrative sample images supplied for
+              this website. They do not represent verified ONE&apos;MORE REP
+              FITNESS GYM UNISEX members, and no specific result is claimed or
+              guaranteed.
             </p>
           </div>
         </div>
@@ -60,7 +61,7 @@ export function Transformations() {
                     <div key={side} className="relative aspect-[3/4] overflow-hidden">
                       <Image
                         src={visual.image}
-                        alt={`Illustrative fitness progress visual — not a real GOOD SHAPE member result.`}
+                        alt="Sample photograph supplied for ONE'MORE REP FITNESS GYM UNISEX — illustrative only, not a verified member result."
                         fill
                         sizes="(max-width: 640px) 45vw, (max-width: 1024px) 24vw, 16vw"
                         className={`object-cover transition-transform duration-700 group-hover:scale-[1.03] ${
