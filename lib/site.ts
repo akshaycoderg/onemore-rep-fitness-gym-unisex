@@ -75,24 +75,23 @@ export type Plan = {
 };
 
 /**
- * Only the monthly starting price (₹1,200) was supplied, and it is a
- * placeholder to confirm before publication. All other plan prices and
- * benefits are draft content. Messages are encoded by whatsappUrl().
+ * Prices confirmed by owner where noted. Plan benefits remain draft until
+ * confirmed. Messages are encoded by whatsappUrl().
  */
 export const plans: Plan[] = [
   {
     id: "daily",
     name: "Daily Pass",
-    price: "Contact",
-    unit: "for Pricing",
-    note: "Draft plan — confirm availability and pricing with the owner.",
+    price: "₹500",
+    unit: "/ day",
+    note: "Price confirmed by owner. Confirm availability and benefits.",
     features: [
       "Strength training focus",
       "Cardio focus",
       "Draft benefits — confirm with owner",
     ],
     message:
-      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in a Daily Pass. Please share availability, pricing and joining details.",
+      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in the Daily Pass (₹500). Please share availability and joining details.",
   },
   {
     id: "monthly",
@@ -113,9 +112,9 @@ export const plans: Plan[] = [
   {
     id: "half-yearly",
     name: "Half-Yearly Plan",
-    price: "Contact",
-    unit: "for Pricing",
-    note: "Draft plan — confirm availability and pricing with the owner.",
+    price: "₹9,000",
+    unit: "/ 6 months",
+    note: "Price confirmed by owner. Confirm availability and benefits.",
     features: [
       "Strength training focus",
       "Cardio focus",
@@ -123,14 +122,14 @@ export const plans: Plan[] = [
       "Draft benefits — confirm with owner",
     ],
     message:
-      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in a Half-Yearly Plan. Please share availability, pricing and joining details.",
+      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in the Half-Yearly Plan (₹9,000). Please share availability and joining details.",
   },
   {
     id: "annual",
     name: "Annual Plan",
-    price: "Contact",
-    unit: "for Pricing",
-    note: "Draft plan — confirm availability and pricing with the owner.",
+    price: "₹12,000",
+    unit: "/ year",
+    note: "Price confirmed by owner. Confirm availability and benefits.",
     features: [
       "Strength training focus",
       "Cardio focus",
@@ -138,7 +137,7 @@ export const plans: Plan[] = [
       "Draft benefits — confirm with owner",
     ],
     message:
-      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in an Annual Plan. Please share availability, pricing and joining details.",
+      "Hello ONE'MORE REP FITNESS GYM UNISEX, I am interested in the Annual Plan (₹12,000). Please share availability and joining details.",
   },
 ];
 
